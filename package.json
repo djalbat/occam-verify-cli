@@ -1,7 +1,7 @@
 {
   "name": "occam-verify-cli",
   "author": "James Smith",
-  "version": "1.0.1313",
+  "version": "1.0.1314",
   "license": "MIT, Anti-996",
   "homepage": "https://github.com/djalbat/occam-verify-cli",
   "description": "Occam's Verifier",
@@ -12,10 +12,10 @@
   "dependencies": {
     "argumentative": "^2.0.47",
     "necessary": "^17.7.2",
-    "occam-furtle": "^3.0.644",
-    "occam-languages": "^3.0.157",
+    "occam-furtle": "^3.0.646",
+    "occam-languages": "^3.0.158",
     "occam-model": "^1.0.642",
-    "occam-nominal": "^1.0.736",
+    "occam-nominal": "^1.0.738",
     "occam-server": "^7.0.142"
   },
   "devDependencies": {
